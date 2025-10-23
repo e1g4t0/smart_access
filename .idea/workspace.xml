@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5d9e3988-a12d-4f62-ae9e-6e8abf597e81" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smart-access.iml" beforeDir="false" afterPath="$PROJECT_DIR$/smart-access.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/SmartAccessApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/SmartAccessApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/AttendanceController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/AttendanceController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/AttendanceGroupController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/AttendanceGroupController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/OrganizationController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/OrganizationController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/TourniquetController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/TourniquetController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/TourniquetTagController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/TourniquetTagController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/TourniquetTypeController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/TourniquetTypeController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/controller/UserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/dto/UserAndDateDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/dto/UserAndDateDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/dto/UserDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/dto/UserDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/dto/UserDTOForLogin.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/dto/UserDTOForLogin.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/dto/UserDTOwithGroup.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/dto/UserDTOwithGroup.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/entity/TourniquetEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/entity/TourniquetEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/entity/TourniquetStatusEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/entity/TourniquetStatusEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/entity/TourniquetTagEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/entity/TourniquetTagEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/entity/UserEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/entity/UserEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/mapper/AttendanceGroupMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/mapper/AttendanceGroupMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/mapper/TourniquetMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/mapper/TourniquetMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/mapper/UserMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/mapper/UserMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/repository/AttendanceGroupRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/repository/AttendanceGroupRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/repository/AttendanceItemRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/repository/AttendanceItemRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/repository/TourniquetRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/repository/TourniquetRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/repository/TourniquetStatusRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/repository/TourniquetStatusRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/repository/TourniquetTagRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/repository/TourniquetTagRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/repository/UserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/repository/UserRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/security/WebSecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/security/WebSecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/security/credentials/UserDetailsImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/security/credentials/UserDetailsImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/security/jwt/JwtService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/security/jwt/JwtService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/service/AttendanceGroupService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/service/AttendanceGroupService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/service/AttendanceService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/service/AttendanceService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/service/OrganizationService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/service/OrganizationService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/service/TourniquetService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/service/TourniquetService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/service/TourniquetTagService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/service/TourniquetTagService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/smart_access/service/UserSerivce.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/smart_access/service/UserSerivce.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/SmartAccessApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/SmartAccessApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/controller/AttendanceController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/controller/AttendanceController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/controller/AttendanceGroupController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/controller/AttendanceGroupController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/controller/OrganizationController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/controller/OrganizationController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/controller/TourniquetController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/controller/TourniquetController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/controller/TourniquetTagController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/controller/TourniquetTagController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/controller/TourniquetTypeController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/controller/TourniquetTypeController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/controller/UserController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/controller/UserController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/dto/UserAndDateDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/dto/UserAndDateDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/dto/UserDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/dto/UserDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/dto/UserDTOForLogin.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/dto/UserDTOForLogin.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/dto/UserDTOwithGroup.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/dto/UserDTOwithGroup.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/entity/TourniquetEntity.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/entity/TourniquetEntity.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/entity/TourniquetStatusEntity.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/entity/TourniquetTagEntity.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/entity/TourniquetTagEntity.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/entity/UserEntity.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/entity/UserEntity.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/mapper/AttendanceGroupMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/mapper/AttendanceGroupMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/mapper/TourniquetMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/mapper/TourniquetMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/mapper/UserMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/mapper/UserMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/repository/AttendanceGroupRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/repository/AttendanceGroupRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/repository/AttendanceItemRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/repository/AttendanceItemRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/repository/TourniquetRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/repository/TourniquetRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/repository/TourniquetStatusRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/repository/TourniquetTagRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/repository/TourniquetTagRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/repository/UserRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/repository/UserRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/security/WebSecurityConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/security/WebSecurityConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/security/credentials/UserDetailsImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/security/credentials/UserDetailsImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/security/jwt/JwtService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/security/jwt/JwtService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/service/AttendanceGroupService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/service/AttendanceGroupService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/service/AttendanceService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/service/AttendanceService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/service/OrganizationService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/service/OrganizationService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/service/TourniquetService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/service/TourniquetService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/service/TourniquetTagService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/service/TourniquetTagService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/smart_access/service/UserSerivce.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/smart_access/service/UserSerivce.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/smart_access-0.0.1-SNAPSHOT.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/smart_access-0.0.1-SNAPSHOT.jar.original" beforeDir="false" afterPath="$PROJECT_DIR$/target/smart_access-0.0.1-SNAPSHOT.jar.original" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHome" value="Use Maven wrapper" />
+        <option name="useMavenConfig" value="true" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="2ZB94KYegUJlMFqFacAAw05wsnK" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "last_opened_file_path": "C:/Users/admin/Desktop/study/diploma/cluster"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\admin\Desktop\study\diploma\cluster\smart-access\src\main\java\com\smart_access\security" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.smart_access.configuration" />
+      <recent name="com.smart_access.mapper" />
+      <recent name="com.smart_access.dto" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="SmartAccessApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="17" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="com.smart_access.SmartAccessApplication" />
+      <module name="smart-access" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.smart_access.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.SmartAccessApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5d9e3988-a12d-4f62-ae9e-6e8abf597e81" name="Changes" comment="" />
+      <created>1701884418732</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1701884418732</updated>
+    </task>
+    <servers />
+  </component>
+</project>
